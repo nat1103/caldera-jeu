@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html data-pirates lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Caldera</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icon-180.png">
+<meta name="theme-color" content="#1d83a1">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <script type="module" crossorigin src="./assets/index-e7cmoxD_.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/preload-helper-R788qrqa.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-Dwjfap8t.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="view" aria-label="L’île de Caldera"></canvas>
+  <div id="hud">
+    <header id="top">
+      <div id="money"><b id="cash">0</b><span id="rate"></span></div>
+      <span id="lives" aria-label="Vies du port" hidden></span>
+      <button id="contract" class="card" aria-label="Contrat en cours, toucher pour les détails">
+        <canvas id="cicon" width="96" height="96"></canvas><span id="cmeta"></span><span id="ctime"></span><i class="bar"><i id="cbar"></i></i>
+      </button>
+      <button id="alarm" class="card" aria-pressed="false" hidden><svg viewBox="0 0 24 24"><path d="M3 20 9.500 8h5L21 20zM9 5l1-2M12 4.500V2M15 5l-1-2"/></svg><span id="atitle"></span><span id="atime"></span></button>
+      <div id="keys">
+        <button id="pause" class="card" aria-label="Pause"></button>
+      </div>
+    </header>
+    <section id="panel" class="card" aria-label="Réglages" hidden></section>
+    <section id="sheet" class="card" hidden></section>
+    <p id="hint" class="card" hidden></p>
+    <nav id="tools" class="card" aria-label="Construire" hidden></nav>
+    <button id="undo" class="card" aria-label="Défaire la dernière construction" hidden><svg viewBox="0 0 24 24"><path d="M9 5 4 10l5 5M4 10h10a6 6 0 0 1 0 12h-3"/></svg></button>
+    <button id="go" aria-label="Construire"><canvas hidden></canvas><svg viewBox="0 0 24 24"><path/></svg><b id="ammo" hidden></b></button>
+    <span id="count" hidden></span>
+    <button id="act" hidden></button>
+    <div id="stick" hidden><i></i></div>
+    <i id="cross" hidden></i>
+    <div id="foe" hidden><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg><b></b></div>
+  </div>
+  <div id="veil" hidden></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div id="modal" hidden><div id="dialog" role="dialog" aria-modal="true" tabindex="-1"></div></div>
+</div>
+</body>
+</html>

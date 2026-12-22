@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-DKps1HOR.js","./dist-BISranZd.js"])))=>i.map(i=>d[i]);
+import{n as e}from"./dist-BISranZd.js";import{t}from"./preload-helper-R788qrqa.js";var n=e(`Preferences`,{web:()=>t(()=>import(`./web-DKps1HOR.js`).then(e=>new e.PreferencesWeb),__vite__mapDeps([0,1]),import.meta.url)});export{n as Preferences};

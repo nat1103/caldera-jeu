@@ -1,7 +1,7 @@
 // Jeu jouable hors ligne : réseau d'abord pour rester à jour, copie locale sinon.
 /** Les fichiers du jeu, et le numéro de sa version : `vite.config.ts` les écrit ici à chaque construction. */
-const FILES = ["assets/index-D75x43mT.js","assets/dist-BISranZd.js","assets/esm-C70P3Pc1.js","assets/preload-helper-R788qrqa.js","assets/web-DKps1HOR.js","assets/index-C7HB01OU.css","assets/lilita-one-latin-400-normal-87r-Z-Re.woff2","assets/rubik-latin-400-normal-j0pmKyiQ.woff2","assets/rubik-latin-500-normal-1os41rQk.woff2","assets/rubik-latin-700-normal-D-tMm-eS.woff2","icon-192.png","manifest.webmanifest"];
-const NAME = 'caldera-57a04fa57c5c';
+const FILES = ["assets/index-DTWdFROV.js","assets/dist-BISranZd.js","assets/esm-C70P3Pc1.js","assets/preload-helper-R788qrqa.js","assets/web-DKps1HOR.js","assets/index-C7HB01OU.css","assets/lilita-one-latin-400-normal-87r-Z-Re.woff2","assets/rubik-latin-400-normal-j0pmKyiQ.woff2","assets/rubik-latin-500-normal-1os41rQk.woff2","assets/rubik-latin-700-normal-D-tMm-eS.woff2","icon-192.png","manifest.webmanifest"];
+const NAME = 'caldera-97d4bd8b04c9';
 
 self.addEventListener('install', (event) => {
   event.waitUntil(keepGame());
